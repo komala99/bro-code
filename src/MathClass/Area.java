@@ -10,7 +10,6 @@ public class Area {
         Scanner sc=new Scanner(System.in);
         System.out.println("Enter radius of the circle :");
         double radius=sc.nextDouble();
-
         double circumference=2*Math.PI*radius;
         System.out.println("Circumference of the circle:"+circumference+"cm^2");
 
